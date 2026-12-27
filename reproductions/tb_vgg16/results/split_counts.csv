@@ -1,0 +1,3 @@
+label,train,val,test
+Normal,2450,350,700
+Tuberculosis,490,70,140
