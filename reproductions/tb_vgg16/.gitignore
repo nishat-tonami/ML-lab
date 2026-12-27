@@ -1,0 +1,7 @@
+data/
+models/
+*.zip
+*.keras
+*.h5
+kaggle.json
+.DS_Store
