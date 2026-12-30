@@ -1,0 +1,13 @@
+{
+  "accuracy": 99.4,
+  "precision": 100.0,
+  "recall": 96.43,
+  "f1": 98.18,
+  "specificity": 100.0,
+  "auroc": 99.94,
+  "tp": 135,
+  "fp": 0,
+  "fn": 5,
+  "tn": 700,
+  "paper_style_auc": 98.22
+}

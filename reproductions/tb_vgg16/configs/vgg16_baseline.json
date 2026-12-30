@@ -1,0 +1,16 @@
+{
+  "run": "vgg16_baseline",
+  "seed": 42,
+  "train_split": "train",
+  "image_size": 256,
+  "batch_size": 32,
+  "epochs": 15,
+  "base": "VGG16, ImageNet weights, all conv layers frozen",
+  "head": "Flatten, Dense 512 ReLU, Dropout 0.2, Dense 2 softmax",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss": "binary_crossentropy",
+  "pixel_scaling": "x / 255",
+  "augmentation": "none",
+  "split": "70/10/20 stratified, seed 42 (splits/*.csv)"
+}
